@@ -1,0 +1,21 @@
+.list-container {
+  padding: 20px;
+  background: #f7f7f7;
+  border-radius: 10px;
+  width: 400px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+
+.list-container h3 {
+  margin-top: 20px;
+  color: #333;
+}
+
+.list-container ul {
+  padding-left: 20px;
+}
+
+.list-container li {
+  margin: 5px 0;
+}
